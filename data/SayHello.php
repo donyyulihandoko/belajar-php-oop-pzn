@@ -48,9 +48,14 @@ trait CanRun
     public abstract function canRun(): void;
 }
 
-class Person
+trait All
 {
     use SayGoodBye, SayHello, Welcome, HasName, CanRun;
+}
+
+class Person
+{
+    use All;
 
     public function canRun(): void
     {
